@@ -1,0 +1,22 @@
+{
+  "name": "elfinity-forms",
+  "version": "1.0.0",
+  "description": "A modern, responsive application portal for internships, projects, jobs, and startup incubation",
+  "main": "index.html",
+  "scripts": {
+    "start": "python server.py",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "forms",
+    "applications",
+    "internships",
+    "jobs",
+    "startups",
+    "responsive",
+    "frontend"
+  ],
+  "author": "Elfinity Foundation",
+  "license": "MIT",
+  "devDependencies": {}
+}
